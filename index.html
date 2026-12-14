@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unit 8 Review: A New Home?</title>
+<meta name="claude:search" content="An online English review class for low B1 adults on a space theme. Students discuss space facts and myths, play vocabulary tic-tac-toe and a taboo game in pairs, do a listening dictation with instant feedback, plan a response to an asteroid threat using the third conditional, and interview an AI Neil Armstrong with indirect questions, then finish with two truths and a lie. Calm dark night-sky design with orange accents and a class timer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, adult, practical lesson handout with interactive parts
+   IDEA: a mission briefing folder; each activity is a numbered briefing sheet
+   PICTURE: the agenda with large hanging times, beside a class timer
+   COLOUR and TYPE: night sky, Mars orange, signal cyan; Chakra Petch + Nunito
+   LAYOUT: sticky section bar, agenda hero, one band per activity */
+:root{color-scheme:dark;--bg:#0b1020;--panel:#141b33;--panel2:#1c2545;--ink:#eef1ff;--mute:#a9b3d6;--mars:#ff6b35;--cyan:#5ce1e6;--star:#ffd23f;--ok:#7be38b;--bad:#ff9d9d;--line:#2b3663}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg) radial-gradient(1100px 520px at 90% -10%,#3a1d2a 0,transparent 60%);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Chakra Petch",system-ui,sans-serif;line-height:1.08;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(28px,4vw,40px)}h3{font-size:21px;color:var(--cyan)}
+.band{padding:clamp(28px,4vw,52px) max(5vw,16px);max-width:1240px;margin:auto}
+button,input,textarea{font:inherit}
+button{font-weight:800;border:0;border-radius:12px;min-height:44px;padding:8px 16px;cursor:pointer;background:var(--panel2);color:var(--ink)}
+button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--star);outline-offset:2px}
+.go{background:var(--mars);color:#1a0b04}.alt{background:var(--cyan);color:#05232a}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.tag{display:inline-block;background:var(--panel2);color:var(--star);border-radius:99px;padding:2px 12px;font-weight:800;font-size:14px}
+.small{font-size:14px;color:var(--mute)}
+.mhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;margin-bottom:14px}.mhead h2{margin:0}
+.steps{margin:0;padding-left:1.3em}.steps li{margin:6px 0}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bank{background:var(--panel2);border-radius:14px;padding:14px 18px}.bank b{color:var(--star)}
+input[type=text],textarea{width:100%;font-size:16px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:#0b1020ee;backdrop-filter:blur(6px);border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px)}
+.nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:800;font-size:14px;padding:8px 12px;border-radius:10px;background:var(--panel)}
+.nav a:hover{background:var(--panel2)}
+.hero{display:grid;gap:22px;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.title{font-size:clamp(36px,5.5vw,54px)}.title span{color:var(--mars)}
+.agenda{list-style:none;margin:16px 0 0;padding:0}
+.agenda li{display:grid;grid-template-columns:86px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.agenda time{font-family:"Chakra Petch";font-size:24px;color:var(--mars);white-space:nowrap}
+.agenda a{color:var(--ink);font-weight:800;text-decoration:none}.agenda a:hover{text-decoration:underline}
+.agenda span{display:block;color:var(--mute);font-size:15px}
+.timer b{display:block;font-family:"Chakra Petch";font-size:clamp(56px,9vw,80px);text-align:center;color:var(--star);line-height:1}
+.timer .ctrl{justify-content:center;margin-top:12px}
+</style>
+<nav class="nav">
+<a href="#plan">Plan</a><a href="#warm">Warm-up</a><a href="#ttt">Vocab 1</a><a href="#taboo">Vocab 2</a><a href="#dict">Vocab 3</a><a href="#asteroid">Asteroid plan</a><a href="#neil">Interview</a><a href="#wrap">Wrap-up</a>
+</nav>
+<section class="band" id="plan">
+<div class="hero">
+<div>
+<span class="tag">Speak Your Mind 3 · Unit 8 review</span>
+<h1 class="title">A New <span>Home?</span></h1>
+<p>Tonight we review the vocabulary, the <b>third conditional</b> and <b>indirect questions</b> from Unit 8, and use them to solve a problem and to interview a famous astronaut.</p>
+<ol class="agenda">
+<li><time>10'</time><div><a href="#warm">Warm-up: Fact or myth?</a><span>Vote, then discuss</span></div></li>
+<li><time>10'</time><div><a href="#ttt">Vocabulary 1: Tic-tac-toe</a><span>Two teams, one board</span></div></li>
+<li><time>15'</time><div><a href="#taboo">Vocabulary 2: Explain it!</a><span>Pairs: Set A and Set B</span></div></li>
+<li><time>10'</time><div><a href="#dict">Vocabulary 3: Dictation</a><span>Listen, write, check</span></div></li>
+<li><time>30'</time><div><a href="#asteroid">Asteroid Kora-9</a><span>Groups: plan, present, look back</span></div></li>
+<li><time>35'</time><div><a href="#neil">Interview Neil Armstrong</a><span>Prepare, interview the AI, report</span></div></li>
+<li><time>10'</time><div><a href="#wrap">Wrap-up: Two truths and a lie</a><span>Plus a 3-2-1 exit ticket</span></div></li>
+</ol>
+</div>
+<div class="card timer" style="align-self:start">
+<h3>Class timer</h3>
+<b id="clock">05:00</b>
+<div class="ctrl"><button onclick="setT(60)">1 min</button><button onclick="setT(180)">3 min</button><button onclick="setT(300)">5 min</button><button onclick="setT(600)">10 min</button></div>
+<div class="ctrl"><button class="go" id="startBtn" onclick="toggleT()">Start</button><button onclick="setT(tTotal)">Reset</button></div>
+</div>
+</div>
+</section>
+
+<style>
+.fm{display:grid;gap:12px}
+.fmrow{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px 18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 14px;align-items:center}
+.fmrow p{margin:0;font-weight:800;font-size:18px}
+.fmrow .exp{grid-column:1/-1;font-weight:400;font-size:16px;color:var(--mute);display:none}
+.fmrow.open .exp{display:block}
+.verdict{font-family:"Chakra Petch";font-weight:700;margin-right:6px}
+.verdict.f{color:var(--ok)}.verdict.m{color:var(--bad)}
+@media(max-width:560px){.fmrow{grid-template-columns:1fr}}
+</style>
+<section class="band" id="warm">
+<div class="mhead"><h2>Warm-up · Fact or myth?</h2><span class="tag">10 min · whole class</span></div>
+<p>Read each sentence. Write <b>F</b> (fact) or <b>M</b> (myth) in the chat. Then we reveal the answer. Were you surprised?</p>
+<div class="fm" id="fm"></div>
+<div class="bank" style="margin-top:18px">
+<p style="margin:0 0 6px"><b>Discuss in small groups (5 minutes). Choose at least three:</b></p>
+<ul class="steps" style="list-style:disc">
+<li>Some people ("flat-earthers") believe the Earth is flat. Why do you think people believe this? Have you ever met one?</li>
+<li>Do you think there is life on the Moon, or anywhere else in the universe? Why or why not?</li>
+<li>Some people say the 1969 Moon landing was fake. What do you think? What would convince you?</li>
+<li>If aliens visited Earth tomorrow, would governments tell us? Would you want to know?</li>
+<li>Rich people now pay millions to travel to space. Is that a good use of money?</li>
+<li>Why do you think myths and conspiracy theories spread so fast on social media?</li>
+</ul>
+<p class="small" style="margin:8px 0 0">Useful: In my opinion… · I doubt that… · There's probably / definitely… · Maybe, but… · What makes you think that? · I see your point, but…</p>
+</div>
+</section>
+
+<style>
+.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:520px}
+.sq{aspect-ratio:1.25;border-radius:14px;background:var(--panel2);border:2px solid var(--line);display:grid;place-items:center;text-align:center;font-weight:800;font-size:clamp(14px,2.2vw,18px);padding:6px;position:relative}
+.sq .mk{position:absolute;inset:0;display:grid;place-items:center;font-family:"Chakra Petch";font-size:clamp(44px,8vw,72px);opacity:.9}
+.sq.X{background:#3a1d14;border-color:var(--mars)}.sq.X .mk{color:var(--mars)}
+.sq.O{background:#0f3036;border-color:var(--cyan)}.sq.O .mk{color:var(--cyan)}
+.sq.c{border-style:dashed;border-color:var(--star)}
+.tttmsg{font-weight:800;color:var(--star);min-height:1.6em}
+</style>
+<section class="band" id="ttt">
+<div class="mhead"><h2>Vocabulary 1 · Tic-tac-toe</h2><span class="tag">10 min · two teams</span></div>
+<div class="grid">
+<div>
+<div class="ctrl" style="margin-bottom:12px"><button class="alt" data-b="0">Board 1: Earth's past</button><button data-b="1">Board 2: Life in space</button><button data-b="2">Board 3: Final round</button></div>
+<div class="board" id="board"></div>
+<p class="tttmsg" id="tttmsg"></p>
+<div class="ctrl"><button onclick="resetBoard()">Clear board</button></div>
+</div>
+<div class="card">
+<h3>How to play</h3>
+<ol class="steps">
+<li>Two teams: <b style="color:var(--mars)">X</b> and <b style="color:var(--cyan)">O</b>.</li>
+<li>Choose a square. You have <b>30 seconds</b> to say a correct sentence with that word.</li>
+<li>If the class agrees, your teacher marks the square (click once for X, twice for O). If not, the other team can steal it.</li>
+<li>The <b>yellow centre square</b> needs a third conditional sentence: <i>If…had…, …would have…</i></li>
+<li>Three in a row wins. Play the best of three boards!</li>
+<li><b>Board 3</b> has grammar words too: use them correctly in a full sentence.</li>
+</ol>
+</div>
+</div>
+</section>
+
+<style>
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button[aria-pressed=true]{background:var(--mars);color:#1a0b04}
+.word{font-family:"Chakra Petch";font-size:clamp(34px,5vw,48px);color:var(--ink);margin:6px 0 10px}
+.no{list-style:none;padding:0;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px}
+.no li{background:#3a1420;color:#ffb3b3;border-radius:99px;padding:4px 12px;font-weight:800;text-decoration:line-through}
+.hidecard .word,.hidecard .no{filter:blur(14px);user-select:none}
+</style>
+<section class="band" id="taboo">
+<div class="mhead"><h2>Vocabulary 2 · Explain it!</h2><span class="tag">15 min · pairs in breakout rooms</span></div>
+<div class="grid">
+<div class="card">
+<h3>Instructions</h3>
+<ol class="steps">
+<li>Open this page on your own device. <b>Partner A</b> uses Set A, <b>Partner B</b> uses Set B. Don't show your screen!</li>
+<li>Round A: Partner A explains a word without saying it or the crossed-out words. Partner B guesses. 3 minutes.</li>
+<li>Round B: change roles.</li>
+<li>Stuck? You can <b>mime it</b> (charades) once per round, with your camera on.</li>
+<li>Count your words. Which pair got the most?</li>
+</ol>
+<p class="small">Useful: It's a kind of… · It's something you use to… · It's the opposite of… · It sounds like…</p>
+</div>
+<div class="card" id="tcard">
+<div class="tabs"><button aria-pressed="true" data-set="A">Set A</button><button aria-pressed="false" data-set="B">Set B</button><button id="hideBtn">Hide card</button></div>
+<span class="small" id="tcount"></span>
+<div class="word" id="tword"></div>
+<ul class="no" id="tno"></ul>
+<div class="ctrl"><button class="go" id="tgot">Got it ✓</button><button id="tpass">Pass</button><b id="tscore" style="margin-left:auto">Score: 0</b></div>
+</div>
+</div>
+</section>
+
+<style>
+.ditems{display:grid;gap:12px}
+.dit{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:grid;gap:10px}
+.dit .ctrl{gap:6px}
+.dit .num{font-family:"Chakra Petch";color:var(--mars);font-size:20px;width:28px}
+.fb{font-size:17px;line-height:1.7}
+.fb .y{color:var(--ok);font-weight:800}.fb .n{color:var(--bad);font-weight:800;text-decoration:underline wavy}
+.lvl button[aria-pressed=true]{background:var(--cyan);color:#05232a}
+</style>
+<section class="band" id="dict">
+<div class="mhead"><h2>Vocabulary 3 · Dictation</h2><span class="tag">10 min · individual</span></div>
+<p>Click <b>Listen</b>, write what you hear, then click <b>Check</b>. Green words are correct; red words are missing or wrong. You can listen as many times as you want, and use <b>Slow</b> if you need it.</p>
+<div class="ctrl lvl" style="margin-bottom:14px"><button aria-pressed="true" data-l="0">Level 1: words</button><button aria-pressed="false" data-l="1">Level 2: phrases</button><button aria-pressed="false" data-l="2">Level 3: sentences</button><b id="dscore" class="small" style="margin-left:auto"></b></div>
+<div class="ditems" id="ditems"></div>
+<div class="ctrl" style="margin-top:14px"><label for="vsel" class="small" style="font-weight:800">Voice:</label><select id="vsel" style="font:inherit;font-size:16px;min-height:44px;max-width:100%;background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:6px 10px"></select><button id="vtest">Test voice</button></div>
+<p class="small" id="dwarn">The audio uses your browser's voices. The most natural ones are marked ★ (for example "Google US English" in Chrome, or the "Natural" voices in Microsoft Edge). If you hear nothing, check your volume.</p>
+</section>
+
+<style>
+.brief{display:grid;gap:18px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:860px){.brief{grid-template-columns:1fr}}
+.alert{background:linear-gradient(135deg,#4a1a10,#24122a);border:1px solid var(--mars);border-radius:18px;padding:20px}
+.alert h3{color:var(--mars)}
+.opts{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-top:16px}
+.opt{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.opt b{display:block}.opt .cost{color:var(--star);font-weight:800;font-size:14px}
+.opt p{margin:.25em 0;font-size:15px}
+.outcome{font-size:19px;font-weight:800;min-height:3em;color:var(--star)}
+</style>
+<section class="band" id="asteroid">
+<div class="mhead"><h2>Asteroid Kora-9</h2><span class="tag">30 min · groups of 3–4</span></div>
+<div class="brief">
+<div class="alert">
+<h3>Emergency briefing</h3>
+<p style="margin:0">A 1.5-km asteroid, <b>Kora-9</b>, will hit the Atlantic Ocean in <b>60 days</b>. Scientists expect <b>tidal waves</b> on the coasts, a cloud of <b>soot and debris</b> that could block the sun for months, and dying crops. Your group is the emergency team. You have a budget of <b>$100 billion</b>.</p>
+<p class="small" style="margin:10px 0 0">Kora-9 is invented for this activity.</p>
+</div>
+<div class="card">
+<h3>Your task</h3>
+<ol class="steps">
+<li><b>Plan (10 min).</b> Choose options from the list (don't go over budget!). Decide the order and who does what.</li>
+<li><b>Present (2 min per group).</b> Explain your plan and why. Other groups ask one polite question: <i>Could you explain why…?</i></li>
+<li><b>Look back (8 min).</b> Your teacher reveals what happened. Write 3 sentences with the third conditional and share them.</li>
+</ol>
+</div>
+</div>
+<div class="opts" id="opts"></div>
+<details class="card" style="margin-top:18px">
+<summary style="cursor:pointer;font-weight:800;color:var(--cyan);min-height:28px">See a sample answer</summary>
+<p><b>Our plan ($100 billion):</b> First, we'll create an <b>international team</b> ($5 billion), because the whole world needs to work together. Then, we'll send a spacecraft to <b>push</b> Kora-9 ($40 billion). It probably won't move it enough, but it might change its direction a little. In addition, we'll <b>evacuate the coasts</b> ($20 billion) to protect people from the tidal waves. Finally, we'll build <b>indoor farms</b> ($20 billion) and <b>protect hospitals</b> ($10 billion), because the soot might block the sun for months. We didn't choose the Mars ship. It's too expensive and it only saves 1,000 people. That leaves $5 billion for emergencies.</p>
+<p style="margin-bottom:0"><b>Looking back:</b> If we had sent the spacecraft earlier, it would have pushed Kora-9 further away. If we hadn't evacuated the coasts, millions of people might have died. If we had chosen the drilling team, we could have destroyed the asteroid, but the astronauts would probably have died.</p>
+</details>
+<div class="grid" style="margin-top:18px">
+<div class="bank">
+<p style="margin:0 0 6px"><b>Language for your plan</b></p>
+<p style="margin:0">First,… Then,… Finally,… · We'll probably… · It might… / It might not… · Maybe we could… · In addition,… · However,… · We chose this because…</p>
+</div>
+<div class="card">
+<h3>Step 3 · What happened?</h3>
+<div class="outcome" id="outcome">Your teacher will reveal the result for each group.</div>
+<div class="ctrl"><button class="go" onclick="reveal()">Reveal a result</button></div>
+<p class="small" style="margin:10px 0 0">Example: <i>If we had sent the spacecraft earlier, it would have pushed the asteroid away. If we hadn't built shelters, many people might have died.</i></p>
+</div>
+</div>
+<div class="card" style="margin-top:18px">
+<h3>Our sentences</h3>
+<p class="small" style="margin-top:0">Your teacher writes the sentences you say or type in the chat. Let's check them together.</p>
+<div class="sbform"><input type="text" id="sgrp" placeholder="Group" aria-label="Group name"><input type="text" id="stxt" placeholder="If we had…, we would have…" aria-label="Sentence"><button class="go" id="sadd">Add</button></div>
+<ol class="sb" id="sb"></ol>
+<div class="ctrl"><button id="scopy">Copy all</button><button id="sclear">Clear</button><span class="small" id="smsg"></span></div>
+</div>
+</section>
+
+<style>
+.sbform{display:grid;grid-template-columns:140px minmax(0,1fr) auto;gap:8px;margin-bottom:12px}
+@media(max-width:600px){.sbform{grid-template-columns:1fr}}
+.sb{margin:0 0 12px;padding-left:1.4em;font-size:clamp(18px,2.2vw,22px)}
+.sb li{padding:8px 0;border-bottom:1px solid var(--line)}
+.sb li span{color:var(--star);font-weight:800;margin-right:8px}
+.sb li button{min-height:32px;padding:2px 10px;margin-left:8px;font-size:14px}
+.sb li.ok{color:var(--ok)}
+.neil{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:960px){.neil{grid-template-columns:1fr}}
+.stepn{font-family:"Chakra Petch";font-size:44px;color:var(--mars);line-height:1}
+.link{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:12px;background:var(--cyan);color:#05232a;font-weight:800;text-decoration:none}
+.qex li{margin:5px 0}
+.notes{display:grid;gap:8px}
+</style>
+<section class="band" id="neil">
+<div class="mhead"><h2>Interview Neil Armstrong</h2><span class="tag">35 min · groups</span></div>
+<p>In 1969, Neil Armstrong was the first person to walk on the Moon. Tonight you are journalists. Your group will interview an AI version of him and report what you learned.</p>
+<div class="neil">
+<div class="card">
+<div class="stepn">1</div>
+<h3>Prepare (10 min)</h3>
+<p style="margin-top:0">Write <b>8 questions</b> in your group:</p>
+<ul class="steps" style="list-style:disc">
+<li><b>4 indirect questions</b>: Could you tell us…? Do you remember…? I'd like to know if…</li>
+<li><b>2 third conditional questions</b>: What would you have done if…?</li>
+<li><b>2 free questions</b>: anything you're curious about!</li>
+</ul>
+<p class="small">Topics: his childhood · training · the trip · the Moon · fear · family · life after 1969</p>
+<ul class="qex small">
+<li>Could you tell us how you felt when you stepped on the Moon?</li>
+<li>What would you have done if the engine hadn't worked?</li>
+</ul>
+</div>
+<div class="card">
+<div class="stepn">2</div>
+<h3>Interview (12 min)</h3>
+<p style="margin-top:0">One person shares their screen and opens the chat. Take turns: each person asks at least 2 questions. Use voice if it's available, or type. Ask follow-up questions too: <i>Really? Why?</i></p>
+<p><a class="link" href="https://character.ai/chat/fwlqzIIL1UaqU-1kXhCRG5rl8XfC7cQDFVJyw4RSBbs" target="_blank" rel="noopener">Open the Neil Armstrong chat</a></p>
+<p class="small">You may need to sign in to Character.ai. Remember: an AI can make mistakes. Check one interesting answer on the internet. Is it true?</p>
+</div>
+<div class="card">
+<div class="stepn">3</div>
+<h3>Report (2–3 min per group)</h3>
+<p style="margin-top:0">Present what you learned. Use this structure:</p>
+<ul class="steps" style="list-style:disc">
+<li>We asked him if / why / how…</li>
+<li>He told us that…</li>
+<li>The most surprising answer was…</li>
+<li>If he hadn't…, he would have…</li>
+<li>We checked one fact: it was true / not true.</li>
+</ul>
+</div>
+</div>
+<div class="card" style="margin-top:18px">
+<h3>Group notes</h3>
+<p class="small" style="margin-top:0">Write short notes here while you interview. Copy them before you leave the page; they aren't saved.</p>
+<div class="notes"><textarea id="notes" rows="6" placeholder="Q1: Could you tell us… → He said…"></textarea>
+<div class="ctrl"><button class="alt" id="copyN">Copy notes</button><span class="small" id="copyMsg"></span></div></div>
+</div>
+</section>
+
+<style>
+.lie{display:grid;gap:10px}
+.lie p{margin:0;background:var(--panel2);border-radius:14px;padding:12px 16px;font-size:18px}
+.lie p b{color:var(--mars);font-family:"Chakra Petch";margin-right:8px}
+.three{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:760px){.three{grid-template-columns:1fr}}
+.three div{background:var(--panel2);border-radius:14px;padding:16px}
+.three b{display:block;font-family:"Chakra Petch";font-size:40px;color:var(--cyan);line-height:1}
+</style>
+<section class="band" id="wrap">
+<div class="mhead"><h2>Wrap-up · Two truths and a lie</h2><span class="tag">10 min · whole class</span></div>
+<div class="grid">
+<div class="card">
+<h3>Your turn</h3>
+<ol class="steps">
+<li>Write <b>three sentences about your life</b> with the third conditional. Two are true, one is a lie.</li>
+<li>Read them to the class (or write them in the chat).</li>
+<li>Classmates ask one polite question before guessing: <i>Could you tell us why…? Do you remember when…?</i></li>
+<li>Then everyone votes: 1, 2 or 3?</li>
+</ol>
+</div>
+<div class="card">
+<h3>Example: which one is the lie?</h3>
+<div class="lie">
+<p><b>1</b>If I hadn't moved to Bogotá, I wouldn't have met my best friend.</p>
+<p><b>2</b>If I had studied engineering, I would have worked for NASA.</p>
+<p><b>3</b>If I hadn't missed my flight in 2019, I wouldn't have seen a famous singer at the airport.</p>
+</div>
+<p class="small" style="margin-bottom:0">Example sentences are invented.</p>
+</div>
+</div>
+<h3 style="margin-top:28px">Exit ticket: 3-2-1 (write in the chat)</h3>
+<div class="three">
+<div><b>3</b>words from tonight you want to remember</div>
+<div><b>2</b>sentences: one with the third conditional, one indirect question</div>
+<div><b>1</b>thing you'd like to practise more next class</div>
+</div>
+</section>
+
+<script>
+{
+/* Warm-up */
+const FM=[
+["You can see the Great Wall of China from space with your own eyes.","m","Myth. Astronauts in orbit say it's too narrow to see without a camera."],
+["There is no gravity on the International Space Station.","m","Myth. Gravity there is about 90% as strong as on Earth. Astronauts float because the station is always falling around the Earth."],
+["Astronauts get a little taller in space.","f","Fact. Without weight on the spine, they can grow about 3%. They return to normal on Earth."],
+["Space is completely silent.","f","Fact. Sound needs air (or water) to travel, and space is almost empty."],
+["Mars is red because it's very hot.","m","Myth. Mars is very cold. It's red because its dust contains iron oxide, which is basically rust."],
+["Memory foam was developed with research for NASA.","f","Fact. It was developed in the 1960s to make seats safer and more comfortable for aircraft."],
+["Scientists are 100% sure an asteroid was the only cause of the dinosaurs' extinction.","m","Myth. Most agree the asteroid was the main cause, but some think huge volcanoes also played a role."],
+["A day on Venus is longer than a year on Venus.","f","Fact. Venus turns very slowly: one day lasts about 243 Earth days, and one year about 225."]];
+const fm=document.getElementById("fm");
+fm.innerHTML=FM.map(([s,v,e],i)=>`<div class="fmrow" id="fm${i}"><p>${i+1}. ${s}</p><button data-i="${i}">Reveal</button><div class="exp"><span class="verdict ${v}">${v==="f"?"FACT":"MYTH"}</span>${e.replace(/^(Fact|Myth)\. /,"")}</div></div>`).join("");
+fm.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const r=document.getElementById("fm"+b.dataset.i);r.classList.toggle("open");b.textContent=r.classList.contains("open")?"Hide":"Reveal"});
+
+/* Tic-tac-toe */
+const BOARDS=[["asteroid","crater","tidal wave","herbivore","extinction","soot","carnivore","debris","survive"],["spacecraft","outer space","zero gravity","memory foam","space station","foil blanket","water filter","astronaut","wireless headset"],["cordless vacuum","survive","maybe","explore","would have","however","the Moon","probably","home insulation"]];
+let bi=0,cells=Array(9).fill("");
+const board=document.getElementById("board"),msg=document.getElementById("tttmsg");
+const L=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+function drawB(){board.innerHTML=BOARDS[bi].map((w,i)=>`<button class="sq ${cells[i]} ${i===4?"c":""}" data-i="${i}" aria-label="${w} ${cells[i]}">${cells[i]?"":w}<span class="mk">${cells[i]}</span></button>`).join("");
+const w=L.find(l=>cells[l[0]]&&l.every(k=>cells[k]===cells[l[0]]));msg.textContent=w?`Team ${cells[w[0]]} wins!`:cells.every(c=>c)?"It's a draw.":""}
+board.addEventListener("click",e=>{const b=e.target.closest(".sq");if(!b)return;const i=+b.dataset.i;cells[i]=cells[i]===""?"X":cells[i]==="X"?"O":"";drawB()});
+document.querySelectorAll("[data-b]").forEach(b=>b.onclick=()=>{bi=+b.dataset.b;cells=Array(9).fill("");document.querySelectorAll("[data-b]").forEach(x=>x.className=x===b?"alt":"");drawB()});
+window.resetBoard=()=>{cells=Array(9).fill("");drawB()};drawB();
+
+/* Taboo */
+const SETS={A:[["asteroid","rock","space","hit"],["extinction","die","disappear","animals"],["herbivore","plants","eat","animal"],["soot","black","smoke","fire"],["space capsule","small","astronaut","travel"],["memory foam","bed","soft","pillow"],["wireless headset","music","ears","cable"],["outer space","Earth","stars","far"],["planet","Earth","Mars","round"],["spacesuit","wear","astronaut","clothes"],["rocket","fly","fast","launch"],["dinosaur","old","big","extinct"],["cordless vacuum","clean","floor","cable"],["explore","discover","travel","new"],["survive","alive","die","live"]],
+B:[["crater","hole","ground","big"],["tidal wave","water","ocean","big"],["carnivore","meat","eat","animal"],["debris","pieces","broken","rubbish"],["zero gravity","float","weight","space"],["foil blanket","warm","silver","cover"],["water filter","clean","drink","dirty"],["home insulation","house","warm","walls"],["astronaut","space","person","travel"],["satellite","phone","orbit","signal"],["alien","green","planet","other"],["telescope","see","stars","look"],["the Moon","night","white","Neil"],["space shuttle","plane","fly","NASA"],["oxygen","air","breathe","need"]]};
+let set="A",ti=0,score=0;
+const tw=document.getElementById("tword"),tno=document.getElementById("tno"),tc=document.getElementById("tcount"),ts=document.getElementById("tscore"),tcard=document.getElementById("tcard");
+function drawT(){const c=SETS[set][ti];tw.textContent=c[0];tno.innerHTML=c.slice(1).map(w=>`<li>${w}</li>`).join("");tc.textContent=`Set ${set} · card ${ti+1} of ${SETS[set].length}`;ts.textContent="Score: "+score}
+function nextT(){ti=(ti+1)%SETS[set].length;drawT()}
+document.getElementById("tgot").onclick=()=>{score++;nextT()};
+document.getElementById("tpass").onclick=nextT;
+document.querySelectorAll("[data-set]").forEach(b=>b.onclick=()=>{set=b.dataset.set;ti=0;score=0;document.querySelectorAll("[data-set]").forEach(x=>x.setAttribute("aria-pressed",x===b));drawT()});
+const hb=document.getElementById("hideBtn");hb.onclick=()=>{tcard.classList.toggle("hidecard");hb.textContent=tcard.classList.contains("hidecard")?"Show card":"Hide card"};
+drawT();
+
+/* Dictation */
+const DL=[["asteroid","extinction","spacecraft","herbivore","insulation","gravity"],
+["outer space","a huge tidal wave","a cordless vacuum","the International Space Station","black smoke and soot"],
+["If the asteroid hadn't hit the Earth, the dinosaurs might have survived.","Could you tell me where you sleep in space?","Space programs have given us many useful inventions.","Maybe humans wouldn't have gone to the Moon.","Do you know if astronauts get bored?","If I had studied harder, I would have passed the test.","Can you explain how astronauts take a shower?","The soot blocked the sunlight for many months.","However, space travel is still very expensive.","Do you think people will live on Mars one day?"]];
+let lv=0;const done={};
+const di=document.getElementById("ditems"),ds=document.getElementById("dscore");
+const norm=s=>s.toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9' ]+/g," ").trim().split(/\s+/).filter(Boolean);
+function lcs(a,b){const m=a.length,n=b.length,t=Array.from({length:m+1},()=>Array(n+1).fill(0));for(let i=m-1;i>=0;i--)for(let j=n-1;j>=0;j--)t[i][j]=a[i]===b[j]?t[i+1][j+1]+1:Math.max(t[i+1][j],t[i][j+1]);const hit=Array(m).fill(false);let i=0,j=0;while(i<m&&j<n){if(a[i]===b[j]){hit[i]=true;i++;j++}else if(t[i+1][j]>=t[i][j+1])i++;else j++}return hit}
+function drawD(){di.innerHTML=DL[lv].map((s,i)=>`<div class="dit"><div class="ctrl"><span class="num">${i+1}</span><button class="alt" data-say="${i}">Listen</button><button data-slow="${i}">Slow</button></div><input type="text" id="d${i}" autocomplete="off" spellcheck="false" aria-label="Write item ${i+1}"><div class="ctrl"><button class="go" data-chk="${i}">Check</button><button data-show="${i}">Show answer</button></div><div class="fb" id="fb${i}"></div></div>`).join("");upd()}
+function upd(){const k=Object.keys(done).filter(x=>x.startsWith(lv+"-"));ds.textContent=k.length?`Correct: ${k.filter(x=>done[x]).length} / ${DL[lv].length}`:""}
+const vsel=document.getElementById("vsel");let VO=[];
+const rank=v=>(/natural|neural|online|premium|enhanced/i.test(v.name)?100:0)+(/^Google (US|UK) English/i.test(v.name)?90:0)+(/aria|jenny|guy|ava|andrew|emma|brian|samantha|daniel|karen|serena/i.test(v.name)?40:0)+(/^en[-_]US/i.test(v.lang)?10:/^en[-_]GB/i.test(v.lang)?8:0)-(/espeak|compact|novelty|albert|bad news|bells|boing|bubbles|cellos|jester|organ|trinoids|whisper|zarvox|wobble|superstar|grandma|grandpa|eddy|flo|reed|rocko|sandy|shelley/i.test(v.name)?200:0);
+function loadV(){try{const all=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang));if(!all.length)return;VO=all.sort((a,b)=>rank(b)-rank(a));let saved="";try{saved=localStorage.getItem("dictVoice")||""}catch(e){}
+vsel.innerHTML=VO.map((v,i)=>`<option value="${i}">${rank(v)>=90?"★ ":""}${v.name.replace(/[<>&]/g,"")} (${v.lang})</option>`).join("");const k=VO.findIndex(v=>v.name===saved);vsel.value=String(k>=0?k:0)}catch(e){}}
+try{loadV();speechSynthesis.onvoiceschanged=loadV}catch(e){}
+vsel.onchange=()=>{try{localStorage.setItem("dictVoice",VO[+vsel.value].name)}catch(e){}};
+document.getElementById("vtest").onclick=()=>say("Hello! Welcome to tonight's class about space.",.95);
+function say(t,r){try{const s=window.speechSynthesis;s.cancel();const u=new SpeechSynthesisUtterance(t);const v=VO[+vsel.value];if(v){u.voice=v;u.lang=v.lang}else u.lang="en-US";u.rate=r;u.pitch=1;setTimeout(()=>s.speak(u),60)}catch(e){document.getElementById("dwarn").textContent="Audio isn't available in this browser. Your teacher will read the items aloud."}}
+di.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset;
+if(d.say)say(DL[lv][+d.say],.95);
+if(d.slow)say(DL[lv][+d.slow],.75);
+if(d.show){document.getElementById("fb"+d.show).innerHTML=`<span class="small">Answer:</span> ${DL[lv][+d.show]}`}
+if(d.chk){const i=+d.chk,tgt=DL[lv][i],tw=tgt.split(/\s+/),tn=norm(tgt),un=norm(document.getElementById("d"+i).value),hit=lcs(tn,un),ok=hit.every(Boolean)&&un.length===tn.length;
+document.getElementById("fb"+i).innerHTML=(ok?'<span class="y">Perfect! </span>':`<span class="small">${hit.filter(Boolean).length} of ${tn.length} words correct: </span>`)+tw.map((w,k)=>`<span class="${hit[k]?"y":"n"}">${w}</span>`).join(" ");done[lv+"-"+i]=ok;upd()}});
+di.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.id?.startsWith("d")){di.querySelector(`[data-chk="${e.target.id.slice(1)}"]`).click()}});
+document.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{lv=+b.dataset.l;document.querySelectorAll("[data-l]").forEach(x=>x.setAttribute("aria-pressed",x===b));drawD()});
+try{speechSynthesis.getVoices()}catch(e){}
+drawD();
+
+/* Asteroid */
+const OPTS=[["Push it","$40 billion","Crash a spacecraft into Kora-9 to change its direction. NASA tested this in 2022.","Needs time; it might not move it enough."],
+["Blow it up","$30 billion","Send rockets with bombs to destroy it.","Debris could hit many places."],
+["Shelters","$25 billion","Build underground shelters for 50 million people.","Most people still outside."],
+["Evacuate the coasts","$20 billion","Move people away from the ocean before the tidal waves.","Chaos, traffic, panic."],
+["Food storage","$15 billion","Store food and seeds for two dark years without sun.","Doesn't save people from the impact."],
+["Mars ship","$60 billion","Send 1,000 people to start a new home on Mars.","Very risky; most people stay."],
+["Warning system","$5 billion","Tell everyone the truth on TV, radio and phones every day.","People might panic."],
+["Giant mirror","$35 billion","Use sunlight from a space mirror to slowly push Kora-9.","Slow; it has never been tried."],
+["Drilling team","$45 billion","Send astronauts to land on Kora-9 and break it from inside.","Extremely dangerous for the crew."],
+["Indoor farms","$20 billion","Grow vegetables inside buildings with special lamps.","Only feeds part of the population."],
+["Protect hospitals","$10 billion","Prepare doctors, medicine and generators for emergencies.","Hospitals near the coast are still in danger."],
+["Protect the internet","$10 billion","Keep electricity, phones and the internet working.","Some areas will still lose power."],
+["International team","$5 billion","Ask all countries to share money, scientists and rockets.","Countries might disagree and lose time."],
+["Keep order","$15 billion","Use police and the army to stop crime and panic.","People might not trust the government."]];
+document.getElementById("opts").innerHTML=OPTS.map(([n,c,p,m])=>`<div class="opt"><b>${n}</b><span class="cost">${c}</span><p>${p}</p><p style="color:var(--bad)">− ${m}</p></div>`).join("");
+const OUT=["Your plan worked, but you started too late: the coasts were hit by smaller tidal waves.","The asteroid broke into pieces. Debris fell on three continents.","Your plan worked perfectly! But people panicked and the cities were chaos for a month.","The soot blocked the sun for a year. Your food was finished after six months.","The asteroid missed the Earth by only 500 km. Everyone celebrated, but you spent all the money.","Your plan failed: the asteroid was bigger than scientists thought."];
+let oi=-1;const oc=document.getElementById("outcome");
+window.reveal=()=>{oi=(oi+1)%OUT.length;oc.textContent=OUT[oi]};
+
+/* Sentence board */
+const sbl=document.getElementById("sb"),sg=document.getElementById("sgrp"),stx=document.getElementById("stxt"),sm=document.getElementById("smsg");let SB=[];
+const esc=t=>t.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function drawS(){sbl.innerHTML=SB.map((x,i)=>`<li class="${x.ok?"ok":""}">${x.g?`<span>${esc(x.g)}</span>`:""}${esc(x.t)}<button data-ok="${i}">${x.ok?"Undo":"✓ Correct"}</button><button data-del="${i}" aria-label="Delete">✕</button></li>`).join("")}
+function addS(){const t=stx.value.trim();if(!t)return;SB.push({g:sg.value.trim(),t,ok:false});stx.value="";stx.focus();drawS()}
+document.getElementById("sadd").onclick=addS;
+stx.addEventListener("keydown",e=>{if(e.key==="Enter")addS()});
+sbl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.del)SB.splice(+b.dataset.del,1);if(b.dataset.ok)SB[+b.dataset.ok].ok=!SB[+b.dataset.ok].ok;drawS()});
+document.getElementById("sclear").onclick=()=>{SB=[];drawS()};
+document.getElementById("scopy").onclick=async()=>{try{await navigator.clipboard.writeText(SB.map(x=>(x.g?x.g+": ":"")+x.t).join("\n"));sm.textContent="Copied."}catch(e){sm.textContent="Copy isn't available here."}};
+
+/* Notes */
+const cm=document.getElementById("copyMsg");
+document.getElementById("copyN").onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById("notes").value);cm.textContent="Copied."}catch(e){cm.textContent="Select the text and press Ctrl+C."}};
+
+/* Timer */
+let tTotal=300,tLeft=300,tId=null,ac=null;
+const clock=document.getElementById("clock"),sb=document.getElementById("startBtn");
+const fmt=s=>String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");
+function beep(){try{if(!ac)return;[0,.25,.5].forEach(d=>{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=880;o.connect(g);g.connect(ac.destination);g.gain.setValueAtTime(.2,ac.currentTime+d);o.start(ac.currentTime+d);o.stop(ac.currentTime+d+.18)})}catch(e){}}
+window.setT=s=>{clearInterval(tId);tId=null;tTotal=s;tLeft=s;clock.textContent=fmt(s);sb.textContent="Start"};
+window.toggleT=()=>{try{ac=ac||new(window.AudioContext||window.webkitAudioContext)()}catch(e){}
+if(tId){clearInterval(tId);tId=null;sb.textContent="Start";return}
+if(tLeft<=0)tLeft=tTotal;sb.textContent="Pause";
+tId=setInterval(()=>{tLeft--;clock.textContent=fmt(tLeft);if(tLeft<=0){clearInterval(tId);tId=null;sb.textContent="Start";clock.textContent="Time!";beep()}},1000)};
+}
+</script>
+</body>
+</html>
